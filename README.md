@@ -20,9 +20,16 @@ learning frontend fundamentals while building things i probably shouldn't be abl
 
 `html` · `css` · `ai agents` · `questionable ideas`
 
+### projects
+
+**OmniCrit** — an early-stage movie discovery experiment built around my love for cinema.  
+currently very much a **work in progress** — Next.js, TypeScript, Tailwind and TMDb under the hood.
+
+**ClaudeGravity** — an experiment around running different AI models inside the Claude Desktop workflow.
+
 ### outside the editor
 
-music · games · sports
+cinema · music · games · sports
 
 ### current status
 
